@@ -110,7 +110,7 @@ def server(input: Inputs, output: Outputs, session: Session):
     """
     
     chat = ChatDatabricks(
-        model="MT_testing2",
+        model="gte",
         system_prompt=system_prompt,
     )
 
