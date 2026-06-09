@@ -42,7 +42,7 @@ pyasn1==0.6.1
 pyasn1-modules==0.4.2
 pydantic==2.11.7
 pydantic-core==2.33.2
-pygments==2.19.2
+pygments==2.20.0
 python-dateutil==2.9.0.post0
 python-multipart==0.0.20 ; platform_system != 'Emscripten'
 questionary==2.1.0 ; platform_system != 'Emscripten'
