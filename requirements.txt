@@ -60,7 +60,7 @@ tqdm==4.67.1
 typing-extensions==4.14.0
 typing-inspection==0.4.1
 uc-micro-py==1.0.3
-urllib3==2.5.0
+urllib3==2.7.0
 uvicorn==0.34.3 ; platform_system != 'Emscripten'
 watchfiles==1.1.0 ; platform_system != 'Emscripten'
 wcwidth==0.2.13 ; platform_system != 'Emscripten'
