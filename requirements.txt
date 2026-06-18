@@ -46,7 +46,7 @@ pygments==2.19.2
 python-dateutil==2.9.0.post0
 python-multipart==0.0.20 ; platform_system != 'Emscripten'
 questionary==2.1.0 ; platform_system != 'Emscripten'
-requests==2.32.4
+requests==2.33.0
 rich==14.0.0
 rsa==4.9.1
 setuptools==80.9.0 ; python_full_version >= '3.12'
